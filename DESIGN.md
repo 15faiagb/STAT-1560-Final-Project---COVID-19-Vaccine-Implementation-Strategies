@@ -12,6 +12,14 @@ E --> H["Combine datasets"]
 G --> H
 H --> I["Infection and death counts from base epidemic model sim"]
 C --> I
+I --> J[Run sim with vaccination factors introduced by age]
+J --> K[Infection and death counts from vaccine sim by age]
+K --> L[Combine age specific simulations into function  to simulate epidemic over multiple days]
+L --> M[Summarize infection and mortality rates by vaccination approach]
+M --> N[Bootstrap contacts matrix and run vaccination simulation over multiple days]
+N --> O[Summarize average infection and mortality rates by vaccination approach]
+O --> P[Summarize and visualize final results]
+
 ### Code Review Questions
 
 1. Is the code well-labeled and easy to follow/logical?
