@@ -1,6 +1,10 @@
 #setting up base/initial population, contact, mortality and epidemic settings
 
 #mostly from epiverse github
+survey_files <- contactsurveys::download_survey(
+  survey = "link",
+  verbose = FALSE
+)
 survey_load <- socialmixr::load_survey(files = survey_files)
 levels(survey_load$participants$country)
 
@@ -65,6 +69,10 @@ COVID_base_model
 
 
 #cleaning mortality data  - limitation: only England and Wales
+mortality_df <- read_excel("location.xlsx",
+                           sheet = "2a",
+                           skip = 5)
+
 mortality_df_clean <- mortality_df |> 
   select(year = 1, country = 2, age = 3, deaths = 4, rate = 5) |>
   filter(year == 2021,
@@ -97,6 +105,7 @@ mortality_by_age
 
 
 #adding mortality rates
+ons_population_raw <- read_excel("location.xls", sheet= "MYE2 - Persons", skip = 7)
 ons_population_clean <- ons_population_raw |> 
   filter(Name == "ENGLAND AND WALES") |> 
   select(-"Code", -"Name", -"Geography", -"All ages") |> 
