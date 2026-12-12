@@ -1,6 +1,6 @@
 ### Input/Output Diagram
 
-### mermaid ###
+``` mermaid ```
 
 ### Code Review Questions
 
