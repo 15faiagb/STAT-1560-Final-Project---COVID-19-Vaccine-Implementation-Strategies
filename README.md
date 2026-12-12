@@ -30,9 +30,28 @@ The following packages are required to run the functions in this repository:
   - A social contact data file that was the basis for UK population counts and contacts matrix creation
  
 - mortality_df
-  - An xls file containing mortality data for England and Wales (though not Scotland and Northern Ireland - limitation of project). Basis for infectation fatality rates (IFRs).
+  - An xls file containing mortality data for England and Wales (though not Scotland and Northern Ireland - limitation of project). Basis for infection fatality rates (IFRs).
   
 - ons_population_raw
   - An xls file for UK population counts used along mortality_df to create IFRs.
 
-###
+### population_contact_mortality_initial_epidemic.R
+
+- R script file that:
+  -   defines the simulation propulation
+  -   creates a contact matrix
+  -   defines mortality rates and infection fatality rates per age group
+  -   creates an epidemic simulation when no vaccination regimens are in place
+
+### vaccine_regimens.R
+
+- R script file that:
+  -   creates 6 simulated vaccination regimens that differ in targeted ages/age sequences and projects infection and death rates for each
+  -   creates vax_regime()
+    -   function that sets up a simulation to examine vaccinating both one group only and groups in a specified order
+  -   combines regimens and calculates an expected infection and death rate per regimen
+  -   loosely compares baseline and vaccine deaths
+  
+### uncertainty_summarizing.R
+
+### tests.R
