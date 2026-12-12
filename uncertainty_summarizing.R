@@ -110,7 +110,7 @@ sum_vax_deaths_uncertain <- t(sapply(expected_death_vax_uncert, function(x){
 }))
 
 for (i in seq_len(n_sims)) {
-  for (j in seq_along(n_sims)) {
+  for (j in seq_along(vax_sims)) {
     
     sum_vax_deaths_uncertain[i, j] <- sum(expected_death_vax_uncert[[i]][[j]],
                                           na.rm = TRUE)
