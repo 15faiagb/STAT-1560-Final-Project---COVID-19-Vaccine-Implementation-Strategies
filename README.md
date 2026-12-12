@@ -40,7 +40,7 @@ The following packages are required to run the functions in this repository:
   
 - ons_population_raw
   - An xls file for UK population counts used along mortality_df to create IFRs.
-  - Source: https://www.ons.gov.uk/Peoplepopulationandcommunity/Populationandmigration/Populationestimates/Datasets/Populationestimatesforukenglandandwalesscotlandandnorthernireland
+  - Source: (2021) https://www.ons.gov.uk/Peoplepopulationandcommunity/Populationandmigration/Populationestimates/Datasets/Populationestimatesforukenglandandwalesscotlandandnorthernireland
 
 ### population_contact_mortality_initial_epidemic.R
 
