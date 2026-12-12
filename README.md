@@ -59,4 +59,4 @@ The following packages are required to run the functions in this repository:
 
 ### tests.R
 - R script file that:
--     
+  -   runs tests on code to maintain accuracy and confidence in results
