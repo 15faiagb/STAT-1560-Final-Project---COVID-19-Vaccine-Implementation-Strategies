@@ -24,6 +24,9 @@ The following packages are required to run the functions in this repository:
 
 - This file, a markdown file explaining the repository, its structure, and the packages that are required to run it.
 
+### DESIGN.md
+- A markdown file with a workflow chart and code review questions
+- 
 ### Data
 
 - survey_load
@@ -60,3 +63,6 @@ The following packages are required to run the functions in this repository:
 ### tests.R
 - R script file that:
   -   runs tests on code to maintain accuracy and confidence in results
+
+### Preliminary Results
+Overall, vaccinating the oldest population first had the greatest absolute benefit in reducing infections and deaths from the simulated COVID-19 epidemic
