@@ -35,11 +35,12 @@ The following packages are required to run the functions in this repository:
  
 - mortality_df
   - An xls file containing mortality data for England and Wales (though not Scotland and Northern Ireland - limitation of project). Basis for infection fatality rates (IFRs).
-  - Source: https://www.ons.gov.uk/Peoplepopulationandcommunity/Populationandmigration/Populationestimates/Datasets/Populationestimatesforukenglandandwalesscotlandandnorthernireland
+  - Source: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathsduetocovid19registeredinenglandandwales2020?utm_source
+
   
 - ons_population_raw
   - An xls file for UK population counts used along mortality_df to create IFRs.
-  - Source: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathsduetocovid19registeredinenglandandwales2020?utm_source
+  - Source: https://www.ons.gov.uk/Peoplepopulationandcommunity/Populationandmigration/Populationestimates/Datasets/Populationestimatesforukenglandandwalesscotlandandnorthernireland
 
 ### population_contact_mortality_initial_epidemic.R
 
