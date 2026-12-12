@@ -53,4 +53,10 @@ The following packages are required to run the functions in this repository:
   
 ### uncertainty_summarizing.R
 
+- R script file that:
+  -   bootstraps the contact matrix to add uncertainty and confidence intervals to infection and death outcomes
+  -   summarizes and visualizes final results
+
 ### tests.R
+- R script file that:
+-     
