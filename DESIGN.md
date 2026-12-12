@@ -1,6 +1,6 @@
 ### Input/Output Diagram
-``` mermaid ```
-Flowchart TD
+```mermaid```
+flowchart TD
 A[Input: survey_load.xls] --> B[Load into R + clean into UK, 2021, age boundaries]
 B --> C[create initial epidemic conditions and model]
 D[Input: mortality_df.xls] --> E[Load into R + clean into age boundaries, 2021, England and Wales]
