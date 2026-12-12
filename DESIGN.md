@@ -1,10 +1,12 @@
 ### Input/Output Diagram
 ``` mermaid ```
-Flowchart
+Flowchart TD
 A[Input: survey_load.xls] --> B[Load into R + clean into UK, 2021, age boundaries]
-C --> C[create initial epidemic conditions and model]
+B --> C[create initial epidemic conditions and model]
 D[Input: mortality_df.xls] --> E[Load into R + clean into age boundaries, 2021, England and Wales]
 F[Input: ons_population_raw.xls] --> G[Load into R + clean into age boundaries, England and Wales, calculated IFR]
+E --> H["Combine datasets"]
+G --> H
 
 ### Code Review Questions
 
