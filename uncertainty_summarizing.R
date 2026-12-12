@@ -82,7 +82,7 @@ below_95 <- apply(sum_infections_vax_uncertain, 2, quantile, prob = 0.025)
 above_95 <- apply(sum_infections_vax_uncertain, 2, quantile, prob = 0.975)
 
 sum_uncertain_inf_results <- data.frame(regimen = seq_along(vax_sims),
-                                        average = mean_infections_vax_uncertain,
+                                        average_infect = mean_infections_vax_uncertain,
                                         low_95 = below_95,
                                         high_95 = above_95)
 
@@ -138,7 +138,7 @@ below_95 <- apply(prevented_deaths_uncertain, 2, quantile, prob = 0.025)
 above_95 <- apply(prevented_deaths_uncertain, 2, quantile, prob = 0.975)
 
 sum_uncertain_deaths_results <- data.frame(regimen = seq_along(vax_sims),
-                                           average = mean_prevented_deaths_uncertain,
+                                           average_deaths = mean_prevented_deaths_uncertain,
                                            low_95 = below_95,
                                            high_95 = above_95)
 
