@@ -151,16 +151,15 @@ sum_uncertain_deaths_results
 
 #key summary tables
 sum_uncertain_inf_results$regimen <- 
-  factor(sum_uncertain_inf_results$regimen,
-         levels = as.character((1:6),
-                               labels = c("vax_0_19_sim",
-                                          "vax_20_39_sim",
-                                          "vax_40_59_sim",
-                                          "vax_oldest_sim",
-                                          "oldest_first",
-                                          "working_first")
-                               
-         ))
+  factor(sum_uncertain_death_results$regimen,
+         levels = c(1, 2, 3, 4, 5, 6),
+         labels = c("vax_0_19",
+                    "vax_20_39",
+                    "vax_40_59",
+                    "vax_oldest",
+                    "oldest_first",
+                    "working_first")
+        )
 sum_uncertain_inf_results
 
 
