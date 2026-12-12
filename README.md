@@ -25,3 +25,12 @@ The following packages are required to run the functions in this repository:
 - This file, a markdown file explaining the repository, its structure, and the packages that are required to run it.
 
 ### Data
+
+- survey_load
+  - A social contact data file that was the basis for UK population counts and contacts matrix creation
+ 
+- mortality_df
+  - An xls file containing mortality data for England and Wales (though not Scotland and Northern Ireland - limitation of project). Basis for infectation fatality rates (IFRs).
+  
+- ons_population_raw
+  - An xls file for UK population counts used along mortality_df to create IFRs.
