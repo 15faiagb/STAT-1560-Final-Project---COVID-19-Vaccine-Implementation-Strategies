@@ -31,12 +31,15 @@ The following packages are required to run the functions in this repository:
 
 - survey_load
   - A social contact data file that was the basis for UK population counts and contacts matrix creation
+  - Source: https://doi.org/10.5281/zenodo.3874557
  
 - mortality_df
   - An xls file containing mortality data for England and Wales (though not Scotland and Northern Ireland - limitation of project). Basis for infection fatality rates (IFRs).
+  - Source: https://www.ons.gov.uk/Peoplepopulationandcommunity/Populationandmigration/Populationestimates/Datasets/Populationestimatesforukenglandandwalesscotlandandnorthernireland?utm_source=chatgpt.com
   
 - ons_population_raw
   - An xls file for UK population counts used along mortality_df to create IFRs.
+  - Source: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathsduetocovid19registeredinenglandandwales2020?utm_source=chatgpt.com
 
 ### population_contact_mortality_initial_epidemic.R
 
