@@ -47,8 +47,7 @@ The following packages are required to run the functions in this repository:
 
 - R script file that:
   -   creates 6 simulated vaccination regimens that differ in targeted ages/age sequences and projects infection and death rates for each
-  -   creates vax_regime()
-    -   function that sets up a simulation to examine vaccinating both one group only and groups in a specified order
+  -   creates vax_regime(): function that sets up a simulation to examine vaccinating both one group only and groups in a specified order
   -   combines regimens and calculates an expected infection and death rate per regimen
   -   loosely compares baseline and vaccine deaths
   
