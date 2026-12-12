@@ -19,6 +19,7 @@ L --> M[Summarize infection and mortality rates by vaccination approach]
 M --> N[Bootstrap contacts matrix and run vaccination simulation over multiple days]
 N --> O[Summarize average infection and mortality rates by vaccination approach]
 O --> P[Summarize and visualize final results]
+```
 
 ### Code Review Questions
 
