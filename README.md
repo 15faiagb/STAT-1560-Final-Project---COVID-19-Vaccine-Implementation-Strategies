@@ -42,7 +42,7 @@ The following packages are required to run the functions in this repository:
   - An xls file for UK population counts used along mortality_df to create IFRs.
   - Source: (2021) https://www.ons.gov.uk/Peoplepopulationandcommunity/Populationandmigration/Populationestimates/Datasets/Populationestimatesforukenglandandwalesscotlandandnorthernireland
 
-### population_contact_mortality_initial_epidemic.R
+### run_analysis.R
 
 - R script file that:
   -   defines the simulation propulation
