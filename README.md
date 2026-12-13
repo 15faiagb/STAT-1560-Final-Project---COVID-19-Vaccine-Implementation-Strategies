@@ -42,6 +42,12 @@ The following packages are required to run the functions in this repository:
   - An xls file for UK population counts used along mortality_df to create IFRs.
   - Source: (2021) https://www.ons.gov.uk/Peoplepopulationandcommunity/Populationandmigration/Populationestimates/Datasets/Populationestimatesforukenglandandwalesscotlandandnorthernireland
 
+### vaccine_function.R
+
+- R script file that:
+  -   creates vax_regime(): function that sets up a simulation to examine vaccinating both one group only and groups in a specified order
+
+
 ### run_analysis.R
 
 - R script file that:
@@ -54,11 +60,6 @@ The following packages are required to run the functions in this repository:
   -   loosely compares baseline and vaccine deaths
   -   bootstraps the contact matrix to add uncertainty and confidence intervals to infection and death outcomes
   -   summarizes and visualizes final results
-
-### vaccine_function.R
-
-- R script file that:
-  -   creates vax_regime(): function that sets up a simulation to examine vaccinating both one group only and groups in a specified order
   
 ### tests.R
 - R script file that:
