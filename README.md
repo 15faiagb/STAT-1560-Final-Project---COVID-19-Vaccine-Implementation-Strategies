@@ -49,24 +49,20 @@ The following packages are required to run the functions in this repository:
   -   creates a contact matrix
   -   defines mortality rates and infection fatality rates per age group
   -   creates an epidemic simulation when no vaccination regimens are in place
-
-### vaccine_regimens.R
-
-- R script file that:
   -   creates 6 simulated vaccination regimens that differ in targeted ages/age sequences and projects infection and death rates for each
-  -   creates vax_regime(): function that sets up a simulation to examine vaccinating both one group only and groups in a specified order
   -   combines regimens and calculates an expected infection and death rate per regimen
   -   loosely compares baseline and vaccine deaths
-  
-### uncertainty_summarizing.R
-
-- R script file that:
   -   bootstraps the contact matrix to add uncertainty and confidence intervals to infection and death outcomes
   -   summarizes and visualizes final results
 
+### vaccine_function.R
+
+- R script file that:
+  -   creates vax_regime(): function that sets up a simulation to examine vaccinating both one group only and groups in a specified order
+  
 ### tests.R
 - R script file that:
   -   runs tests on code to maintain accuracy and confidence in results
 
 ### Preliminary Results
-Overall, vaccinating the oldest population first had the greatest absolute benefit in reducing infections and deaths from the simulated COVID-19 epidemic
+Overall, vaccinating the oldest population first had the greatest absolute benefit in reducing deaths from the simulated COVID-19 epidemic
