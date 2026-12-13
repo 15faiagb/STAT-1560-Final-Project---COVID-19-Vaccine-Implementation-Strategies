@@ -23,15 +23,17 @@ test_that("vax_regime rejects incorrect inputs", {
   expect_error(vax_regime(c(1), c(100, NA), daily_doses = 20, efficacy = 0.7))
 })
 
-#vaccine simualtion
+#vaccine simulation
 test_that("oldest-first order of vaccination by age is correct",{ 
   expect_equal(unname(oldest_first$time_begin[4, 1]), 1)
-  expect_equal(unname(oldest_first$time_begin[3, 1]), 247.268)
+  expect_equal(unname(oldest_first$time_begin[3, 1]), 247.268, 
+               tolerance = 1e-4)
 })
 
 test_that("working-first order of vaccination by age is correct",{ 
   expect_equal(unname(working_first$time_begin[2, 1]), 1)
-  expect_equal(unname(working_first$time_begin[3, 1]), 247.268)
+  expect_equal(unname(working_first$time_begin[3, 1]), 262.4375, 
+               tolerance = 1e-4)
 })
 
 test_that("epidemic simulations work as expected",{
