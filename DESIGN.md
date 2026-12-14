@@ -1,5 +1,9 @@
 ### Input/Output Diagram
 ```mermaid
+---
+config:
+  theme : neutral
+---
 flowchart TD
 A[Input: survey_load.xls]
 A --> B[Load into R + clean into UK, 2021, age boundaries]
