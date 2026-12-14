@@ -73,7 +73,7 @@ test_that("vaccination regimen ends as expected",{
 })
 
 test_that("vaccination regimens are different from each other",{
-  expect_false(identical(vax_oldest, vax_oldest_sim))
+  expect_false(identical(oldest_first, vax_oldest_sim))
 })
 
 test_that("ifr behaves as expected",{
