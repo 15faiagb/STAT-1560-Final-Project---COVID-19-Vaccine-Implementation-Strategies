@@ -18,7 +18,7 @@ install.packages(c("contactsurveys", "socialmixr", "epidemics", "tidyverse", "wp
 ├── README.md <- provides a project overview and instructions on how to use a repository
 ├── .gitignore <- keeps data off of GitHub
 ├── vaccine_function.R <- defines vax_regime()
-├── run_analysis.R <- calls vax_regime() and runs workflow
+├── run_analysis.R <- calls vax_regime(), runs workflow, and saved to results.pdf
 ├── tests.R <- testthat tests to verify results
 ├── results/ results tables and visualizations 
 ```
