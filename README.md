@@ -28,12 +28,12 @@ install.packages(c("contactsurveys", "socialmixr", "epidemics", "tidyverse", "wp
   - A social contact data file that was the basis for UK population counts and contacts matrix creation
   - Source: https://doi.org/10.5281/zenodo.3874557
  
-- mortality_df
+- covid2021reftables1.xlsx
   - An xls file containing mortality data for England and Wales (though not Scotland and Northern Ireland - limitation of project). Basis for infection fatality rates (IFRs).
   - Source: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathsduetocovid19registeredinenglandandwales2020?utm_source
 
   
-- ons_population_raw
+- ukpopestimatesmid2021on2021geographyfinal.xls
   - An xls file for UK population counts used along mortality_df to create IFRs.
   - Source: (2021) https://www.ons.gov.uk/Peoplepopulationandcommunity/Populationandmigration/Populationestimates/Datasets/Populationestimatesforukenglandandwalesscotlandandnorthernireland
 
