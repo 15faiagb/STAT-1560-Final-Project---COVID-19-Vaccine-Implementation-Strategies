@@ -90,4 +90,11 @@ source("tests.R")
 Overall, vaccinating the oldest population first had the greatest absolute benefit in reducing deaths from the simulated COVID-19 epidemic
 
 
-### Resources
+### References
+Epiverse-TRACE. (n.d.). Scenario modelling for outbreak analytics with R: Summary and setup. https://epiverse-trace.github.io/tutorials-late/index.html#motivation
+
+Levin, A. T., Hanage, W. P., Owusu-Boaitey, N., Cochran, K. B., Walsh, S. P., & Meyerowitz-Katz, G. (2020). Assessing the age specificity of infection fatality rates for COVID-19: Systematic review, meta-analysis, and public policy implications. European Journal of Epidemiology, 35(12), 1123–1138. https://doi.org/10.1007/s10654-020-00698-1
+(for IFR caluculation)
+
+Yang, C., Yang, Y., & Li, Y. (2021). Assessing vaccination priorities for different ages and age-specific vaccination strategies of COVID-19 using an SEIR modelling approach. PLOS ONE, 16(12), Article e0261236. https://doi.org/10.1371/journal.pone.0261236
+(for epidemic simulation metrics)
