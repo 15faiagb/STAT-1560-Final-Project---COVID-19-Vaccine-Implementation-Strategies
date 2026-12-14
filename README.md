@@ -44,6 +44,11 @@ install.packages(c("contactsurveys", "socialmixr", "epidemics", "tidyverse", "wp
 
 
 ### run_analysis.R
+Open the project's main folder in R, then run:
+
+```
+source("run_analysis.R")
+```
 
 - R script file that:
   -   defines the simulation propulation
@@ -57,7 +62,7 @@ install.packages(c("contactsurveys", "socialmixr", "epidemics", "tidyverse", "wp
   -   summarizes and visualizes final results
   
 ### tests.R
-- R script file thatruns tests on code to maintain accuracy and confidence in results
+- R script file that runs tests on code to maintain accuracy and confidence in results
 
 Open the project's main folder in R, then run:
 
@@ -75,5 +80,14 @@ source("tests.R")
 - Regimens with a sequential vaccine order like `oldest_first` behaves differently than a regimen that only vaccinates the first age group independently like `vax_oldest_sim`
 - `ifr_by_age` does not calculate any deaths when ifr = 0
 
-### Preliminary Results
+### Modeling Decisions and Assumptions
+
+
+### Output Files 
+
+
+### Results and Recommendation
 Overall, vaccinating the oldest population first had the greatest absolute benefit in reducing deaths from the simulated COVID-19 epidemic
+
+
+### Resources
