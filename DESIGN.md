@@ -5,13 +5,10 @@ config:
   theme : neutral
 ---
 flowchart TD
-A[Input: survey_load.xls]
-A --> B[Load into R + clean into UK, 2021, age boundaries]
+A[Input: survey_load.xls] --> B[Load into R + clean into UK, 2021, age boundaries]
 B --> C[create initial epidemic conditions and model]
-D[Input: mortality_df.xls]
-D --> E[Load into R + clean into age boundaries, 2021, England and Wales]
-F[Input: ons_population_raw.xls]
-F --> G[Load into R + clean into age boundaries, England and Wales, calculated IFR]
+D[Input: mortality_df.xls] --> E[Load into R + clean into age boundaries, 2021, England and Wales]
+F[Input: ons_population_raw.xls] --> G[Load into R + clean into age boundaries, England and Wales, calculated IFR]
 E --> H["Combine datasets"]
 G --> H
 H --> I["Infection and death counts from base epidemic model sim"]
