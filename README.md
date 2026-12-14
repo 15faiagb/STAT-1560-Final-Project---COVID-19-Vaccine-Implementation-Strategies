@@ -25,11 +25,11 @@ install.packages(c("contactsurveys", "socialmixr", "epidemics", "tidyverse", "wp
 
 ## Short Demo/Basic Structure
 ```
-contacts <- contact_matrix()
-population <- population()
-vax_implementation <- model_default()
-infections_vax <- epidemic_size()
-expected_death_vax <- infections_vax * ifr_by_age$ifr
+contacts <- contact_matrix() #create simulated contacts
+population <- population() #combine contacts information with population age info for population df
+vax_implementation <- model_default() #simulates epidemic by age considering contacts
+infections_vax <- epidemic_size() #simulates infections
+expected_death_vax <- infections_vax * ifr_by_age$ifr #calculates deaths
 ```
 
 ### Data
