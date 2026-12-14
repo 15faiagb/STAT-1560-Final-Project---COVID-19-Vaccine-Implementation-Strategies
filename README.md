@@ -57,8 +57,23 @@ install.packages(c("contactsurveys", "socialmixr", "epidemics", "tidyverse", "wp
   -   summarizes and visualizes final results
   
 ### tests.R
-- R script file that:
-  -   runs tests on code to maintain accuracy and confidence in results
+- R script file thatruns tests on code to maintain accuracy and confidence in results
+
+Open the project's main folder in R, then run:
+
+```
+source("tests.R")
+```
+- `mortality_by_age` did not lose and death observation in the cleaning process
+- `mortality_rates_uk` maintained population and death counts during cleaning process
+- `vax_regime()` rejects various invalid inputs
+- `oldest_first` starts vaccinating the oldest age group and only continues once to 2nd oldest age group when everyone from the old age group is vaccinated
+- `working_first` starts vaccinating the highest working age group and only continues once to 2nd highest working age group when everyone from the highest working age group is vaccinated
+- `vax_implementation` adheres to time constraints and does not produce NA values
+- `vax_regime()`  group-specific rate of vaccination is 0 when efficacy is 0 and greater than or equal to 0 when efficacy is 1
+- `vax_regime()` ends as expected
+- Regimens with a sequential vaccine order like `oldest_first` behaves differently than a regimen that only vaccinates the first age group independently like `vax_oldest_sim`
+- `ifr_by_age` does not calculate any deaths when ifr = 0
 
 ### Preliminary Results
 Overall, vaccinating the oldest population first had the greatest absolute benefit in reducing deaths from the simulated COVID-19 epidemic
