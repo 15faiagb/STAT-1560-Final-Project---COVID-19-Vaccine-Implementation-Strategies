@@ -37,14 +37,18 @@ install.packages(c("contactsurveys", "socialmixr", "epidemics", "tidyverse", "wp
   - Source: (2021) https://www.ons.gov.uk/Peoplepopulationandcommunity/Populationandmigration/Populationestimates/Datasets/Populationestimatesforukenglandandwalesscotlandandnorthernireland
 
 ### vaccine_function.R
+Open the project's main folder in R, then run:
+
+```
+source(" vaccine_function.R")
+```
 
 - R script file that:
   -   creates vax_regime(): function that sets up a simulation to examine vaccinating both one group only and groups in a specified order
 
 
 ### run_analysis.R
-Open the project's main folder in R, then run:
-
+From the project's main folder:
 ```
 source("run_analysis.R")
 ```
@@ -63,7 +67,7 @@ source("run_analysis.R")
 ### tests.R
 - R script file that runs tests on code to maintain accuracy and confidence in results
 
-Open the project's main folder in R, then run:
+From the project's main folder:
 
 ```
 source("tests.R")
