@@ -7,6 +7,10 @@ This repository is centered around a function that synthesizes six different vac
 ## Packages Required 
 
 The following packages are required to run the code in this repository: `contactsurveys`, `socialmixr`, `epidemics`, `tidyverse`, `wpp2024`, `dplyr`, `ggplot2`, `readxl`, `testthat`.
+Install them one:
+```{r}
+install.packages(c("contactsurveys", "socialmixr", "epidemics", "tidyverse", "wpp2024", "dplyr", "ggplot2", "readxl", "testthat"))
+```
 
 ## Repository Structure
 
