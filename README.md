@@ -18,7 +18,7 @@ install.packages(c("contactsurveys", "socialmixr", "epidemics", "tidyverse", "wp
 ├── README.md <- provides a project overview and instructions on how to use a repository
 ├── .gitignore <- keeps data off of GitHub
 ├── vaccine_function.R <- defines vax_regime()
-├── run_analysis.R <- calls vax_regime() and saves results to results/
+├── run_analysis.R <- calls vax_regime() and runs workflow
 ├── tests.R <- testthat tests to verify results
 ├── results/ results tables and visualizations 
 ```
@@ -84,9 +84,6 @@ source("tests.R")
 - **England and Wales mortality.** Though the contact matrix and population is based on the entirety of the UK, the mortality metrics are based on an only England and Wales population.
 - **365 day simulation.** The paper uses an 180 day model but in order to see the impacts oldest_first and working_first vaccine regimens, this simulation is over 365 days.
 - **Efficacy option.** There is a built in option in the function to change vaccine efficacy between 0 and 1. Though efficacy is set to 1 throughout this project to reduce dependent variable amount, future projects can readily simulate vaccine efficacy's effects on this population. 
-
-### Output Files 
-
 
 ### Results and Recommendation
 Average infections remained the highest by a slight margin in the oldest_first vaccine regimen. This is logical because as older adults in the population with the fewest contacts in the population are vaccinated first, there is nothing slowing the transmission of disease in the higher contact younger age groups. The working_first vaccine regimen which targeted the age groups with the highest contacts, had the lowest average infection count. The oldest_first vaccine regimen had the largest count of deaths averted by an extremely large margin, in agreeance with the consensus found in the utilized papers. Taking this all into account, implementing the **oldest_first** regimen would most likely result in the greatest absolute benefit out of all the regimens. Though it would come with a lightly higher infection count, it would ultimately reduce the most adverse outcome, death, at such a greater degree. 
