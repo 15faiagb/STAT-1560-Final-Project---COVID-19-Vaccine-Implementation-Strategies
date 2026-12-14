@@ -14,9 +14,9 @@ install.packages(c("contactsurveys", "socialmixr", "epidemics", "tidyverse", "wp
 ```
 
 ## Repository Structure
-
-### README.MD
-
+```
+├──
+```
 ### Data
 
 - survey_load
