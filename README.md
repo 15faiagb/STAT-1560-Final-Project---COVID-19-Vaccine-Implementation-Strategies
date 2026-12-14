@@ -84,7 +84,7 @@ source("tests.R")
 - `ifr_by_age` does not calculate any deaths when ifr = 0
 
 ### Modeling Decisions and Assumptions
-- **2021 metrics.** The epidemic metrics such as the transmission_rate, infectiousness_rate, and recovery_rate are derived from a paper from late 2021. In order to reduce confounding as much as possible, other variables such as population counts were also taken from a 2021 source. The only exeption is the IFR, which was derived from a 2020 paper (still pre-vaccine numbers however).
+- **2021 metrics.** The epidemic metrics such as the transmission_rate, infectiousness_rate, and recovery_rate are derived from a paper from late 2021. In order to reduce confounding as much as possible, other variables such as population counts were also taken from a 2021 source. The only exception is the IFR, which was derived from a 2020 paper (still pre-vaccine numbers however).
 - **England and Wales mortality.** Though the contact matrix and population is based on the entirety of the UK, the mortality metrics are based on an only England and Wales population.
 - **365 day simulation.** The paper uses an 180 day model but in order to see the impacts oldest_first and working_first vaccine regimens, this simulation is over 365 days.
 - **Efficacy option.** There is a built in option in the function to change vaccine efficacy between 0 and 1. Though efficacy is set to 1 throughout this project to reduce dependent variable amount, future projects can readily simulate vaccine efficacy's effects on this population. 
