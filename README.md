@@ -83,14 +83,13 @@ source("tests.R")
 - **2021 metrics.** The epidemic metrics such as the transmission_rate, infectiousness_rate, and recovery_rate are derived from a paper from late 2021. In order to reduce confounding as much as possible, other variables such as population counts were also taken from a 2021 source. The only exeption is the IFR, which was derived from a 2020 paper (still pre-vaccine numbers however).
 - **England and Wales mortality.** Though the contact matrix and population is based on the entirety of the UK, the mortality metrics are based on an only England and Wales population.
 - **365 day simulation.** The paper uses an 180 day model but in order to see the impacts oldest_first and working_first vaccine regimens, this simulation is over 365 days.
-- **Efficacy option** There is a built in option in the function to change vaccine efficacy between 0 and 1. Though efficacy is set to 1 throughout this project to reduce dependent variable amount, future projects can readily simulate vaccine efficacy's effects on this population. 
+- **Efficacy option.** There is a built in option in the function to change vaccine efficacy between 0 and 1. Though efficacy is set to 1 throughout this project to reduce dependent variable amount, future projects can readily simulate vaccine efficacy's effects on this population. 
 
 ### Output Files 
 
 
 ### Results and Recommendation
-Overall, vaccinating the oldest population first had the greatest absolute benefit in reducing deaths from the simulated COVID-19 epidemic
-
+Average infections remained the highest by a slight margin in the oldest_first vaccine regimen. This is logical because as older adults in the population with the fewest contacts in the population are vaccinated first, there is nothing slowing the transmission of disease in the higher contact younger age groups. The working_first vaccine regimen which targeted the age groups with the highest contacts, had the lowest average infection count. The oldest_first vaccine regimen had the largest count of deaths averted by an extremely large margin, in agreeance with the consensus found in the utilized papers. Taking this all into account, implementing the **oldest_first** regimen would most likely result in the greatest absolute benefit out of all the regimens. Though it would come with a lightly higher infection count, it would ultimately reduce the most adverse outcome, death, at such a greater degree. 
 
 ### References
 Epiverse-TRACE. (n.d.). Scenario modelling for outbreak analytics with R: Summary and setup. https://epiverse-trace.github.io/tutorials-late/index.html#motivation
