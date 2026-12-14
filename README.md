@@ -32,7 +32,6 @@ install.packages(c("contactsurveys", "socialmixr", "epidemics", "tidyverse", "wp
   - An xls file containing mortality data for England and Wales (though not Scotland and Northern Ireland - limitation of project). Basis for infection fatality rates (IFRs).
   - Source: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathsduetocovid19registeredinenglandandwales2020?utm_source
 
-  
 - ukpopestimatesmid2021on2021geographyfinal.xls
   - An xls file for UK population counts used along mortality_df to create IFRs.
   - Source: (2021) https://www.ons.gov.uk/Peoplepopulationandcommunity/Populationandmigration/Populationestimates/Datasets/Populationestimatesforukenglandandwalesscotlandandnorthernireland
@@ -81,7 +80,10 @@ source("tests.R")
 - `ifr_by_age` does not calculate any deaths when ifr = 0
 
 ### Modeling Decisions and Assumptions
-
+- **2021 metrics.** The epidemic metrics such as the transmission_rate, infectiousness_rate, and recovery_rate are derived from a paper from late 2021. In order to reduce confounding as much as possible, other variables such as population counts were also taken from a 2021 source. The only exeption is the IFR, which was derived from a 2020 paper (still pre-vaccine numbers however).
+- **England and Wales mortality.** Though the contact matrix and population is based on the entirety of the UK, the mortality metrics are based on an only England and Wales population.
+- **365 day simulation.** The paper uses an 180 day model but in order to see the impacts oldest_first and working_first vaccine regimens, this simulation is over 365 days.
+- **Efficacy option** There is a built in option in the function to change vaccine efficacy between 0 and 1. Though efficacy is set to 1 throughout this project to reduce dependent variable amount, future projects can readily simulate vaccine efficacy's effects on this population. 
 
 ### Output Files 
 
