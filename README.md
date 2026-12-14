@@ -22,6 +22,20 @@ install.packages(c("contactsurveys", "socialmixr", "epidemics", "tidyverse", "wp
 ├── tests.R <- testthat tests to verify results
 ├── results/ results tables and visualizations 
 ```
+
+## Short Demo/Basic Structure
+```
+contacts <- contact_matrix()
+                                     
+population <- population()
+
+vax_implementation <- model_default()
+
+infections_vax <- epidemic_size()
+
+expected_death_vax <- infections_vax * ifr_by_age$ifr
+```
+
 ### Data
 
 - survey_load
