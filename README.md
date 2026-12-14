@@ -33,7 +33,7 @@ install.packages(c("contactsurveys", "socialmixr", "epidemics", "tidyverse", "wp
   - Source: https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/deaths/datasets/deathsduetocovid19registeredinenglandandwales2020?utm_source
 
 - ukpopestimatesmid2021on2021geographyfinal.xls
-  - An xls file for UK population counts used along mortality_df to create IFRs.
+  - An xls file for UK population counts used along covid2021reftables1 to create IFRs.
   - Source: (2021) https://www.ons.gov.uk/Peoplepopulationandcommunity/Populationandmigration/Populationestimates/Datasets/Populationestimatesforukenglandandwalesscotlandandnorthernireland
 
 ### vaccine_function.R
