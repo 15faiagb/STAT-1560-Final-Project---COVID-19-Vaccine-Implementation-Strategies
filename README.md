@@ -40,7 +40,7 @@ install.packages(c("contactsurveys", "socialmixr", "epidemics", "tidyverse", "wp
 Open the project's main folder in R, then run:
 
 ```
-source(" vaccine_function.R")
+source("vaccine_function.R")
 ```
 
 - R script file that:
