@@ -15,7 +15,12 @@ install.packages(c("contactsurveys", "socialmixr", "epidemics", "tidyverse", "wp
 
 ## Repository Structure
 ```
-├──
+├── README.md <- provides a project overview and instructions on how to use a repository
+├── .gitignore <- keeps data off of GitHub
+├── vaccine_function.R <- defines vax_regime()
+├── run_analysis.R <- calls vax_regime() and saves results to results/
+├── tests.R <- testthat tests to verify results
+├── results/ results tables and visualizations 
 ```
 ### Data
 
